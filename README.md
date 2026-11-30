@@ -40,9 +40,7 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
    pip install -r requirements.txt
    ```
 
-3. Put `dataset.csv` in the `data/` folder.
-
-4. Run the whole project:
+3. Run the whole project:
    ```
    python src/main.py
    ```
@@ -53,9 +51,8 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
    python src/main.py --skip-cv
    ```
 
-5. Plots are saved to `figures/` and tables to `results/`.
+4. Plots are saved to `figures/` and tables to `results/`.
 
-To use the notebook instead, run `jupyter notebook` and open `notebooks/FDS_Spotify_Popularity.ipynb`, then run all cells.
 
 ## Results
 
