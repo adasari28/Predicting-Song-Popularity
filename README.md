@@ -21,8 +21,6 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
 │   ├── models.py      model training, cross validation, test evaluation
 │   ├── importance.py  permutation feature importance
 │   └── main.py        runs everything in order
-├── notebooks/
-│   └── FDS_Spotify_Popularity.ipynb   same analysis as one notebook
 ├── figures/           saved plots
 ├── results/           saved result tables (csv)
 ├── docs/              project proposal
