@@ -1,0 +1,15 @@
+# dataset is downloaded from Kaggle, not stored in the repo
+data/*.csv
+data/*.zip
+
+# python / jupyter junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# mac
+.DS_Store
+
+# environments
+.venv/
+venv/

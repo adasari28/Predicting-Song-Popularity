@@ -1,0 +1,6 @@
+model,test_RMSE,test_MAE,test_R2
+Baseline (mean),20.451,17.12,-0.0
+Linear Regression,16.847,12.009,0.321
+Random Forest,17.981,13.923,0.227
+Gradient Boosting,15.67,11.084,0.413
+Gradient Boosting (no genre),18.611,14.823,0.172
