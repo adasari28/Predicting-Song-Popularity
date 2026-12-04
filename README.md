@@ -1,6 +1,6 @@
 # What Makes a Song Popular on Spotify?
 
-FDS Group 10: Anuraag Dasari, Priyansh Ratnala, Marc Chishibanji
+FDS Group 10 (Brainers) : Anuraag Dasari, Priyansh Ratnala, Marc Chishibanji
 
 We look at whether a track's audio features and genre can predict its Spotify popularity score (0 to 100), and which features matter most. We compare a mean baseline, linear regression, random forest and gradient boosting using RMSE and MAE.
 
