@@ -1,6 +1,6 @@
 # What Makes a Song Popular on Spotify?
 
-FDS Group 10 (Brainers) : Anuraag Dasari, Priyansh Ratnala, Marc Chishibanji
+FDS Group 10: Anuraag Dasari, Priyansh Ratnala, Marc Chishibanji
 
 We look at whether a track's audio features and genre can predict its Spotify popularity score (0 to 100), and which features matter most. We compare a mean baseline, linear regression, random forest and gradient boosting using RMSE and MAE.
 
@@ -8,12 +8,13 @@ We look at whether a track's audio features and genre can predict its Spotify po
 
 [Spotify Tracks Dataset on Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset). It has about 114,000 tracks across 114 genres, and about 89,700 unique tracks after cleaning.
 
-The dataset is not included in this repo. Download it from Kaggle, unzip it, and put `dataset.csv` in the `data/` folder.
+- `data/dataset.csv`: the raw dataset from Kaggle (114,000 rows)
+- `data/spotify_clean.csv`: the processed dataset after cleaning (89,740 unique tracks). The notebook creates this file.
 
 ## Project structure
 
 ```
-├── data/              dataset.csv goes here (not tracked by git)
+├── data/              raw dataset.csv and processed spotify_clean.csv
 ├── src/
 │   ├── config.py      paths, feature lists, settings
 │   ├── data_prep.py   loading and cleaning
@@ -21,6 +22,8 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
 │   ├── models.py      model training, cross validation, test evaluation
 │   ├── importance.py  permutation feature importance
 │   └── main.py        runs everything in order
+├── notebooks/
+│   └── FDS_Spotify_Popularity.ipynb   same analysis as one notebook
 ├── figures/           saved plots
 ├── results/           saved result tables (csv)
 ├── docs/              project proposal
@@ -40,7 +43,9 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
    pip install -r requirements.txt
    ```
 
-3. Run the whole project:
+3. The raw data is already in `data/dataset.csv`.
+
+4. Run the whole project:
    ```
    python src/main.py
    ```
@@ -51,8 +56,9 @@ The dataset is not included in this repo. Download it from Kaggle, unzip it, and
    python src/main.py --skip-cv
    ```
 
-4. Plots are saved to `figures/` and tables to `results/`.
+5. Plots are saved to `figures/` and tables to `results/`.
 
+To use the notebook instead, run `jupyter notebook` and open `notebooks/FDS_Spotify_Popularity.ipynb`, then run all cells.
 
 ## Results
 

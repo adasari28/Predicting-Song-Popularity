@@ -1,5 +1,5 @@
-# dataset is downloaded from Kaggle, not stored in the repo
-data/*.csv
+# raw and cleaned datasets are kept in data/
+# data/*.csv  (dataset files are now included in the repo)
 data/*.zip
 
 # python / jupyter junk
